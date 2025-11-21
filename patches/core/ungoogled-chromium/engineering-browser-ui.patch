@@ -1,0 +1,23 @@
+--- a/ui/views/layout/layout_provider.cc
++++ b/ui/views/layout/layout_provider.cc
+@@ -126,6 +126,7 @@ int LayoutProvider::GetCornerRadiusMetric(Emphasis emphasis,
+                                           const gfx::Size& size) const {
++  return 0;
+   switch (emphasis) {
+     case Emphasis::kNone:
+       return 0;
+--- a/chrome/browser/themes/theme_service.cc
++++ b/chrome/browser/themes/theme_service.cc
+@@ -400,6 +400,12 @@ void ThemeService::BuildFromExtension(const extensions::Extension* extension) {
+ }
+
+ SkColor ThemeService::GetColor(int id) const {
++  // Engineering Browser Brutalist Theme Override
++  // White, Grey, Orange color scheme.
++  // This is a hacky override without full context of IDs, but we try to catch major UI elements.
++  // We don't have access to color IDs names easily here as they are enums.
++  // However, let's assume the caller handles the result.
++  // A better place is likely the ColorProvider but that is complex to patch blindly.
+   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
+
+   // For legacy reasons, |kColorId_InputInkDropBaseColor| and

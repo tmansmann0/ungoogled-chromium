@@ -1,0 +1,19 @@
+--- a/chrome/app/theme/chromium/BRANDING
++++ b/chrome/app/theme/chromium/BRANDING
+@@ -1,8 +1,8 @@
+-COMPANY_FULLNAME=The Chromium Authors
+-COMPANY_SHORTNAME=The Chromium Authors
+-PRODUCT_FULLNAME=Chromium
+-PRODUCT_SHORTNAME=Chromium
+-PRODUCT_INSTALLER_FULLNAME=Chromium Installer
+-PRODUCT_INSTALLER_SHORTNAME=Chromium Installer
+-COPYRIGHT=Copyright 2022 The Chromium Authors. All rights reserved.
+-MAC_BUNDLE_ID=org.chromium.Chromium
++COMPANY_FULLNAME=Engineering Browser Authors
++COMPANY_SHORTNAME=Engineering Browser Authors
++PRODUCT_FULLNAME=Engineering Browser
++PRODUCT_SHORTNAME=Engineering Browser
++PRODUCT_INSTALLER_FULLNAME=Engineering Browser Installer
++PRODUCT_INSTALLER_SHORTNAME=Engineering Browser Installer
++COPYRIGHT=Copyright 2025 Engineering Browser Authors. All rights reserved.
++MAC_BUNDLE_ID=org.engineering.browser
